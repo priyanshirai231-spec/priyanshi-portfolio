@@ -1,0 +1,177 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 7447 >>
+stream
+0.050 0.070 0.110 rg
+BT /F2 20 Tf 44.00 795.89 Td (PRIYANSHI RAI) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 10.5 Tf 44.00 780.89 Td (Full-Stack & Applied AI Developer) Tj ET
+0.320 0.360 0.420 rg
+BT /F1 8.4 Tf 44.00 767.89 Td (Bhopal, MP, India  |  +91 9754917643  |  priyanshirai231@gmail.com) Tj ET
+0.320 0.360 0.420 rg
+BT /F1 8.4 Tf 44.00 756.89 Td (GitHub: github.com/priyanshirai231-spec  |  LinkedIn: linkedin.com/in/priyanshi-rai-407596360) Tj ET
+1.1 w
+0.060 0.360 0.580 RG
+44.00 748.89 m 551.28 748.89 l S
+0.060 0.360 0.580 rg
+BT /F2 9.5 Tf 44.00 729.89 Td (EDUCATION) Tj ET
+0.75 w
+0.720 0.820 0.900 RG
+44.00 725.89 m 551.28 725.89 l S
+0.080 0.100 0.140 rg
+BT /F2 9.6 Tf 44.00 712.89 Td (Oriental Institute of Science and Technology \(OIST\), Bhopal) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 8.5 Tf 489.28 712.89 Td (Expected 2029) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.8 Tf 44.00 700.89 Td (Bachelor of Technology \(B.Tech\) in Computer Science & Engineering) Tj ET
+0.350 0.390 0.450 rg
+BT /F1 8.3 Tf 44.00 689.89 Td (Focus Areas: Web Dev  |  AI/ML  |  Web3/Blockchain  |  Research) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 9.5 Tf 44.00 670.89 Td (HACKATHON WINS & ACHIEVEMENTS) Tj ET
+0.75 w
+0.720 0.820 0.900 RG
+44.00 666.89 m 551.28 666.89 l S
+0.060 0.360 0.580 rg
+BT /F2 8.6 Tf 48.00 653.89 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 653.89 Td (1st Prize Winner - Yuva 6.0: Clinched 1st place nationally in the Accessibility track for building) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 642.29 Td (and deploying GOD-Sign ISL, a real-time full-stack Indian Sign Language solution.) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8.6 Tf 48.00 630.69 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 630.69 Td (National Finalist \(Top 10\) - DevFusion 2.0 \(IIT Bombay\): Ranked in the Top 10 out of 1,280+ teams) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 619.09 Td (for rapid end-to-end prototyping and software delivery.) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8.6 Tf 48.00 607.49 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 607.49 Td (National Finalist - Vihaan 9.0 \(DTU\): Selected among nationwide finalist teams at Delhi) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.6 Tf 57.00 595.89 Td (Technological University for technical architecture and execution.) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 9.5 Tf 44.00 568.29 Td (FEATURED PROJECTS) Tj ET
+0.75 w
+0.720 0.820 0.900 RG
+44.00 564.29 m 551.28 564.29 l S
+0.080 0.100 0.140 rg
+BT /F2 9.2 Tf 44.00 551.29 Td (GOD-Sign ISL - Real-Time Sign Language & Gesture Recognition Platform) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8 Tf 44.00 540.29 Td (1st Prize @ Yuva 6.0  |  Tech: React, Node.js, MediaPipelines, Supabase) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 528.79 Td (Engineered a real-time Indian Sign Language detection interface using MediaPipelines for low-latency) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 517.59 Td (hand-landmark tracking, paired with responsive React components and Supabase backend authentication) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 506.39 Td (for interactive accessibility learning workflows.) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 9.2 Tf 44.00 491.19 Td (Custom Document AI - Document Extraction & RAG Query Pipeline) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8 Tf 44.00 480.19 Td (Applied AI  |  Tech: Python, Node.js, Vector DB, REST APIs, RAG) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 468.69 Td (Built an end-to-end document intelligence pipeline utilizing text extraction, vector embeddings, and) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 457.49 Td (LLM APIs to query complex multi-page files via structured PDF parsing, chunking, and contextual) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 446.29 Td (retrieval endpoints.) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 9.2 Tf 44.00 431.09 Td (Collabrix - Real-Time Collaborative Developer Workspace) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8 Tf 44.00 420.09 Td (Top 10 @ IIT Bombay  |  Tech: React, Node.js, Express.js, MongoDB) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 408.59 Td (Built and shipped a collaborative full-stack platform under rapid hackathon constraints, delivering) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 397.39 Td (seamless multi-user workflows, real-time state updates, and production-ready architecture.) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 9.2 Tf 44.00 382.19 Td (Full-Stack Application & Auth Engine \(MERN\)) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8 Tf 44.00 371.19 Td (Core Architecture  |  Tech: React, Node.js, Express.js, MongoDB, REST APIs) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 359.69 Td (Architected a modular REST API featuring JWT-based authentication, role-based route protection,) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 44.00 348.49 Td (MongoDB schema validation, and responsive React UI components for secure CRUD operations.) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 9.5 Tf 44.00 320.29 Td (EXPERIENCE, OPEN-SOURCE & LEADERSHIP) Tj ET
+0.75 w
+0.720 0.820 0.900 RG
+44.00 316.29 m 551.28 316.29 l S
+0.080 0.100 0.140 rg
+BT /F2 8.9 Tf 44.00 303.29 Td (Open-Source Contributor - GirlScript Summer of Code \(GSSoC '26\) & Winter of Code Social) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8.4 Tf 48.00 291.79 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 57.00 291.79 Td (Resolved production issues, reviewed pull requests, and shipped frontend/backend features across) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 57.00 280.19 Td (open-source repositories via Git/GitHub.) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.9 Tf 44.00 265.59 Td (Co-OD, Content & Communication - GDG on Campus OIST) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8.4 Tf 48.00 254.09 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 57.00 254.09 Td (Coordinated technical workshops, developer events, and community communications for student) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 57.00 242.49 Td (engineers at OIST Bhopal.) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.9 Tf 44.00 227.89 Td (Active Member & Problem Setter - IEEE Student Branch & OIST ACM Student Chapter) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 8.4 Tf 48.00 216.39 Td (-) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 57.00 216.39 Td (Authored algorithmic DSA contest problems and engaged in technical initiatives and hackathons.) Tj ET
+0.060 0.360 0.580 rg
+BT /F2 9.5 Tf 44.00 188.79 Td (TECHNICAL SKILLS & RESEARCH FOCUS) Tj ET
+0.75 w
+0.720 0.820 0.900 RG
+44.00 184.79 m 551.28 184.79 l S
+0.080 0.100 0.140 rg
+BT /F2 8.4 Tf 44.00 171.79 Td (Languages:) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 171.79 Td (C, C++, Java, Python, JavaScript \(ES6+\), TypeScript, HTML5, CSS3) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.4 Tf 44.00 158.79 Td (Frontend:) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 158.79 Td (React.js, Tailwind CSS, Responsive UI/UX) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.4 Tf 44.00 145.79 Td (Backend & Databases:) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 145.79 Td (Node.js, Express.js, FastAPI, RESTful APIs, MongoDB, PostgreSQL / Supabase) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.4 Tf 44.00 132.79 Td (AI / Emerging Tech:) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 132.79 Td (RAG Pipelines, Vector Embeddings, MediaPipelines, Document AI, Explainable AI) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 121.79 Td (\(XAI\) Research, Web3 / Blockchain Fundamentals) Tj ET
+0.080 0.100 0.140 rg
+BT /F2 8.4 Tf 44.00 108.79 Td (Developer Tools:) Tj ET
+0.220 0.250 0.300 rg
+BT /F1 8.4 Tf 148.00 108.79 Td (Git, GitHub, Postman, Linux, VS Code, Vercel, Render) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7901
+%%EOF
